@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Thiệp cưới — Lễ thành hôn của Hoàng Log &amp; Mai Thanh Thí. Thông tin sự kiện, bản đồ và xác nhận tham dự."
+    />
+    <title>Hoàng Log &amp; Mai Thanh Thí — Thiệp cưới</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="#top" class="nav__brand">L &amp; T</a>
+        <button
+          type="button"
+          class="nav__toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Mở menu"
+          id="nav-toggle"
+        >
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+        <ul class="nav__list" id="nav-menu">
+          <li><a href="#couple">Cặp đôi</a></li>
+          <li><a href="#story">Câu chuyện</a></li>
+          <li><a href="#events">Sự kiện</a></li>
+          <li><a href="#gallery">Album</a></li>
+          <li><a href="#rsvp">Xác nhận</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Lời mời">
+        <div class="hero__bg" role="img" aria-label="Hình nền cô dâu chú rể"></div>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow hero__anim">Trân trọng kính mời</p>
+          <h1 class="hero__title">
+            <span class="hero__names hero__anim">Hoàng Log</span>
+            <span class="hero__ampersand hero__anim">&amp;</span>
+            <span class="hero__names hero__anim">Mai Thanh Thí</span>
+          </h1>
+          <p class="hero__date hero__anim">Thứ Bảy, 15 tháng 11 năm 2026</p>
+          <p class="hero__venue hero__anim">Nhà hàng The Reverie Saigon · TP. Hồ Chí Minh</p>
+          <a class="btn btn--light hero__anim" href="#events">Xem chi tiết lễ cưới</a>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Cuộn xuống</span>
+        </div>
+      </section>
+
+      <section class="section section--cream section--reveal" id="couple">
+        <div class="container narrow">
+          <p class="section__eyebrow reveal">Hai trái tim — một hành trình</p>
+          <h2 class="section__title reveal">Chúng mình</h2>
+          <div class="couple-grid">
+            <article class="person-card reveal">
+              <div class="person-card__photo">
+                <img
+                  src="static/avatar_thi.jpg"
+                  alt="Mai Thanh Thí mặc áo dài đỏ, bối cảnh sân chùa truyền thống"
+                  width="320"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="person-card__name">Mai Thanh Thí</h3>
+              <p class="person-card__role">Cô dâu</p>
+              <p class="person-card__text">
+                Thích cà phê sáng, sách và những chuyến đi ngắn cuối tuần. Tin rằng tình yêu là sự đồng hành
+                kiên nhẫn và chân thành mỗi ngày.
+              </p>
+            </article>
+            <div class="couple-heart reveal" aria-hidden="true">♥</div>
+            <article class="person-card reveal">
+              <div class="person-card__photo">
+                <img
+                  src="static/avatar_log.jpg"
+                  alt="Hoàng Log mặc vest xám, chụp trong cửa hàng"
+                  width="320"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="person-card__name">Hoàng Log</h3>
+              <p class="person-card__role">Chú rể</p>
+              <p class="person-card__text">
+                Kỹ sư thích nấu ăn và chạy bộ. Hứa sẽ luôn lắng nghe, cười cùng em và đứng về phía em trong
+                mọi điều nhỏ nhất.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--quote section--reveal" id="story">
+        <div class="container">
+          <blockquote class="quote-block reveal">
+            <p>
+              “Chúng mình gặp nhau vào một chiều mưa nhẹ ở quán sách cũ — không hẹn trước, chỉ là hai lối đi
+              tình cờ chạm nhau. Từ đó, mỗi ngày đều là một trang mới mà hai đứa cùng viết.”
+            </p>
+            <footer>— Hoàng Log &amp; Mai Thanh Thí</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section section--reveal" id="timeline">
+        <div class="container">
+          <p class="section__eyebrow reveal">Hành trình của chúng mình</p>
+          <h2 class="section__title reveal">Cột mốc</h2>
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <span class="timeline__year">2019</span>
+              <h3 class="timeline__heading">Lần đầu gặp gỡ</h3>
+              <p>Tại workshop typography — hai người ngồi cạnh bàn và trao đổi về font chữ suốt buổi.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__year">2021</span>
+              <h3 class="timeline__heading">Chính thức yêu</h3>
+              <p>Sau chuyến đi Đà Lạt, Hoàng Log ngỏ lời dưới hàng thông — Mai Thanh Thí gật đầu không cần suy nghĩ thêm.</p>
+            </li>
+            <li class="timeline__item reveal">
+              <span class="timeline__year">2025</span>
+              <h3 class="timeline__heading">Lời cầu hôn</h3>
+              <p>Trên ban công nhà riêng, với ánh nến và playlist cả hai cùng tự tay chọn.</p>
+            </li>
+            <li class="timeline__item timeline__item--highlight reveal">
+              <span class="timeline__year">2026</span>
+              <h3 class="timeline__heading">Về chung một nhà</h3>
+              <p>15.11.2026 — ngày chúng mình mời bạn chứng kiến lời hứa trọn đời.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--events section--reveal" id="events">
+        <div class="container">
+          <p class="section__eyebrow reveal">Sự kiện</p>
+          <h2 class="section__title reveal">Lễ cưới &amp; tiệc mừng</h2>
+          <div class="events-grid">
+            <article class="event-card reveal">
+              <div class="event-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80&auto=format&fit=crop"
+                  alt="Không gian lễ cưới"
+                  width="560"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="event-card__body">
+                <h3 class="event-card__title">Lễ vu quy</h3>
+                <p class="event-card__meta">
+                  <time datetime="2026-11-14T09:00">Thứ Sáu, 14.11.2026 — 09:00</time>
+                </p>
+                <p class="event-card__address">
+                  Tư gia nhà gái<br />
+                  128 Nguyễn Văn Trỗi, Q. Phú Nhuận, TP.HCM
+                </p>
+                <p class="event-card__note">Dress code: Áo dài / semi-formal pastel.</p>
+              </div>
+            </article>
+            <article class="event-card event-card--reverse reveal">
+              <div class="event-card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=80&auto=format&fit=crop"
+                  alt="Không gian tiệc cưới sang trọng"
+                  width="560"
+                  height="360"
+                  loading="lazy"
+                />
+              </div>
+              <div class="event-card__body">
+                <h3 class="event-card__title">Tiệc cưới</h3>
+                <p class="event-card__meta">
+                  <time datetime="2026-11-15T18:00">Thứ Bảy, 15.11.2026 — 18:00</time>
+                </p>
+                <p class="event-card__address">
+                  The Reverie Saigon<br />
+                  22-36 Nguyễn Huệ, Q.1, TP.HCM
+                </p>
+                <p class="event-card__note">Valet parking miễn phí cho khách mời. Xin đến đúng giờ khai tiệc.</p>
+              </div>
+            </article>
+          </div>
+          <div class="map-wrap reveal">
+            <h3 class="map-wrap__title">Bản đồ tiệc cưới</h3>
+            <div class="map-frame">
+              <iframe
+                title="Bản đồ The Reverie Saigon"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.424598978!2d106.7036!3d10.7769!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f4670702e31%3A0xa5777fb3a5bb9972!2sThe%20Reverie%20Saigon!5e0!3m2!1svi!2s!4v1700000000000!5m2!1svi!2s"
+                width="600"
+                height="380"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <a
+              class="btn btn--outline"
+              href="https://maps.google.com/?q=The+Reverie+Saigon"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Mở Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cream section--reveal" id="gallery">
+        <div class="container">
+          <p class="section__eyebrow reveal">Khoảnh khắc</p>
+          <h2 class="section__title reveal">Album ảnh cưới</h2>
+          <p class="section__lead reveal">
+            Một vài khung hình chúng mình chọn từ bộ ảnh pre-wedding — cảm ơn bạn đã là một phần trong câu
+            chuyện của hai đứa.
+          </p>
+          <div class="gallery gallery--split" data-gallery>
+            <figure class="gallery__item gallery__item--feature reveal">
+              <img
+                src="static/album_1.jpg"
+                alt="Hoàng Log và Mai Thanh Thí chụp selfie trong gương, áo len đôi"
+                width="640"
+                height="640"
+                loading="lazy"
+              />
+            </figure>
+            <div class="gallery__side">
+              <figure class="gallery__item gallery__item--tile reveal">
+                <img
+                  src="static/album_4.jpg"
+                  alt="Hoàng Log đứng bên hàng hoa vàng cam"
+                  width="768"
+                  height="1024"
+                  loading="lazy"
+                />
+              </figure>
+              <figure class="gallery__item gallery__item--tile reveal">
+                <img
+                  src="static/album_5.jpg"
+                  alt="Mai Thanh Thí trong khung cảnh thân thuộc"
+                  width="768"
+                  height="1024"
+                  loading="lazy"
+                />
+              </figure>
+              <figure class="gallery__item gallery__item--tile reveal">
+                <img
+                  src="static/album_2.jpg"
+                  alt="Cặp đôi dạo phố buổi tối"
+                  width="768"
+                  height="768"
+                  loading="lazy"
+                />
+              </figure>
+              <figure class="gallery__item gallery__item--tile reveal">
+                <img
+                  src="static/album_3.jpg"
+                  alt="Cặp đôi ngồi quán ngoài trời, ánh đèn ấm"
+                  width="767"
+                  height="767"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </div>
+          <p class="gallery-credit reveal">Ảnh kỷ niệm của hai đứa — lưu trong thư mục <code>static/</code>.</p>
+        </div>
+      </section>
+
+      <section class="section section--rsvp section--reveal" id="rsvp">
+        <div class="container narrow">
+          <p class="section__eyebrow reveal">Phản hồi</p>
+          <h2 class="section__title reveal">Xác nhận tham dự</h2>
+          <p class="section__lead reveal">
+            Sự hiện diện của bạn là món quà ý nghĩa nhất. Xin cho chúng mình biết trước ngày
+            <strong>1 tháng 11 năm 2026</strong> để sắp xếp chỗ ngồi chu đáo.
+          </p>
+          <form class="rsvp-form reveal" id="rsvp-form" novalidate>
+            <div class="form-row">
+              <label for="guest-name">Họ và tên <span class="req">*</span></label>
+              <input type="text" id="guest-name" name="name" required autocomplete="name" placeholder="Nguyễn Văn A" />
+            </div>
+            <div class="form-row form-row--half">
+              <div>
+                <label for="guest-email">Email</label>
+                <input type="email" id="guest-email" name="email" autocomplete="email" placeholder="ban@email.com" />
+              </div>
+              <div>
+                <label for="guest-phone">Số điện thoại</label>
+                <input type="tel" id="guest-phone" name="phone" autocomplete="tel" placeholder="09xx xxx xxx" />
+              </div>
+            </div>
+            <div class="form-row">
+              <fieldset class="fieldset">
+                <legend>Bạn sẽ tham dự? <span class="req">*</span></legend>
+                <label class="radio">
+                  <input type="radio" name="attendance" value="yes" required />
+                  Vui lòng dự tiệc
+                </label>
+                <label class="radio">
+                  <input type="radio" name="attendance" value="no" />
+                  Rất tiếc không thể tham dự
+                </label>
+              </fieldset>
+            </div>
+            <div class="form-row">
+              <label for="guest-count">Số khách đi cùng (không kể bạn)</label>
+              <select id="guest-count" name="companions">
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3+</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="guest-note">Gửi lời chúc (tuỳ chọn)</label>
+              <textarea id="guest-note" name="message" rows="4" placeholder="Một vài dòng yêu thương..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Gửi xác nhận</button>
+            <p
+              class="form-hint"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              tabindex="-1"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section--gift section--reveal" id="gift">
+        <div class="container narrow">
+          <p class="section__eyebrow reveal">Hộp mừng cưới</p>
+          <h2 class="section__title reveal">Quà tặng</h2>
+          <p class="section__lead reveal">
+            Sự hiện diện của bạn đã là niềm vui lớn. Nếu bạn muốn gửi lời chúc kèm quà, chúng mình xin phép nhận
+            chuyển khoản để thuận tiện cho cả hai phía.
+          </p>
+          <div class="gift-box reveal">
+            <p><strong>Chủ tài khoản:</strong> Mai Thanh Thí</p>
+            <p><strong>Ngân hàng:</strong> Vietcombank — Chi nhánh TP.HCM</p>
+            <p><strong>Số tài khoản:</strong> <span class="mono">0123456789</span></p>
+            <p class="gift-note">Nội dung CK: <span class="mono">LOGTHANHTHI</span></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner reveal">
+        <p class="footer__names">Hoàng Log &amp; Mai Thanh Thí</p>
+        <p class="footer__date">15 · 11 · 2026</p>
+        <p class="footer__thanks">Cảm ơn bạn đã đến với ngày trọng đại của chúng mình.</p>
+        <a href="#top" class="footer__top">Lên đầu trang</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button type="button" class="lightbox__close" aria-label="Đóng">&times;</button>
+      <img class="lightbox__img" alt="" />
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
